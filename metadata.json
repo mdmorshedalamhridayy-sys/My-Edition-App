@@ -1,0 +1,6 @@
+{
+  "name": "PocketCut AI",
+  "description": "An advanced hybrid Video Editor that works online and offline with excellent performance on low-end devices. Features multi-layer timeline, trim & cut, text & stickers, filters, and AI-enabled auto subtitles, background removal, and cinematic effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
